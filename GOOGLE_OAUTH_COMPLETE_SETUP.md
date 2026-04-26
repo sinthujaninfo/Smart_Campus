@@ -20,7 +20,7 @@
 ## Prerequisites
 
 ✅ **Google Credentials Already Configured:**
-- Client ID: `***REMOVED***`
+- Client ID: `SECRET_REMOVED`
 - Project ID: `infinite-deck-290106`
 - Authorized redirect URIs: `http://localhost:8080/login/oauth2/code/google`
 - JavaScript origins: `http://localhost:5173`
@@ -49,7 +49,7 @@ npm install --save-dev @types/node
 File: `frontend1/.env.local`
 
 ```env
-VITE_GOOGLE_CLIENT_ID=***REMOVED***
+VITE_GOOGLE_CLIENT_ID=SECRET_REMOVED
 VITE_GOOGLE_REDIRECT_URI=http://localhost:5173
 VITE_API_BASE_URL=http://localhost:8080
 ```
@@ -95,8 +95,8 @@ Add these lines:
 
 ```properties
 # Google OAuth Configuration
-google.oauth.client-id=***REMOVED***
-google.oauth.client-secret=***REMOVED***
+google.oauth.client-id=SECRET_REMOVED
+google.oauth.client-secret=SECRET_REMOVED
 google.oauth.enabled=true
 
 # CORS Configuration

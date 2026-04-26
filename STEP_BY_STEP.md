@@ -114,8 +114,8 @@ public class AuthResponse {
 **Added:**
 ```properties
 # Google OAuth Configuration
-google.oauth.client-id=***REMOVED***
-google.oauth.client-secret=***REMOVED***
+google.oauth.client-id=SECRET_REMOVED
+google.oauth.client-secret=SECRET_REMOVED
 google.oauth.enabled=true
 ```
 
@@ -128,7 +128,7 @@ google.oauth.enabled=true
 ### Step 1: Created Environment Variables
 **File**: `frontend1/.env.local`
 ```env
-VITE_GOOGLE_CLIENT_ID=***REMOVED***
+VITE_GOOGLE_CLIENT_ID=SECRET_REMOVED
 VITE_GOOGLE_REDIRECT_URI=http://localhost:8080/login/oauth2/code/google
 VITE_API_BASE_URL=http://localhost:8080
 ```

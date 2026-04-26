@@ -285,8 +285,8 @@ npm run dev
 
 ### Google Cloud Console
 - **Project ID**: infinite-deck-290106
-- **Client ID**: ***REMOVED***
-- **Client Secret**: ***REMOVED***
+- **Client ID**: SECRET_REMOVED
+- **Client Secret**: SECRET_REMOVED
 - **Redirect URI**: http://localhost:8080/login/oauth2/code/google
 
 ### Application Configuration

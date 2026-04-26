@@ -470,7 +470,7 @@ npm run dev
 - Documentation: 6 files created
 
 ### Configuration Details
-- Google Client ID: ***REMOVED***
+- Google Client ID: SECRET_REMOVED
 - Frontend Port: 5173
 - Backend Port: 8080
 - OAuth Endpoint: /api/auth/google/verify

@@ -36,7 +36,7 @@ Before proceeding, verify you have:
 
 1. **Google Cloud Console Setup** ✓
    - Project: `infinite-deck-290106`
-   - OAuth 2.0 Client ID: `***REMOVED***`
+   - OAuth 2.0 Client ID: `SECRET_REMOVED`
    - Credentials Configured
 
 2. **Frontend Environment** ✓
@@ -70,7 +70,7 @@ npm install @react-oauth/google jwt-decode
 Check `frontend1/.env.local`:
 
 ```env
-VITE_GOOGLE_CLIENT_ID=***REMOVED***
+VITE_GOOGLE_CLIENT_ID=SECRET_REMOVED
 VITE_GOOGLE_REDIRECT_URI=http://localhost:8080/login/oauth2/code/google
 VITE_API_BASE_URL=http://localhost:8080
 ```
@@ -93,8 +93,8 @@ All configuration is already in `src/main/resources/application.properties`:
 
 ```properties
 # Google OAuth Configuration
-google.oauth.client-id=***REMOVED***
-google.oauth.client-secret=***REMOVED***
+google.oauth.client-id=SECRET_REMOVED
+google.oauth.client-secret=SECRET_REMOVED
 google.oauth.enabled=true
 ```
 

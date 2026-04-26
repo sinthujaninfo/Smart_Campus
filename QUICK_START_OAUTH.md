@@ -142,7 +142,7 @@ Check: Database for AppUser collection
 ## 📊 Current Configuration
 
 **Google OAuth Settings:**
-- Client ID: `***REMOVED***`
+- Client ID: `SECRET_REMOVED`
 - Project: `infinite-deck-290106`
 - Redirect: `http://localhost:8080/login/oauth2/code/google`
 
